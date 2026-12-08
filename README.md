@@ -17,7 +17,7 @@
 ## ~/boot
  
 <div align="center">
-<img src="boot.svg" alt="Boot log: sensors mounted, models loaded, quantized, deployed, still learning, ready" width="100%"/>
+<img src="boot.svg" alt="Boot log: sensors mounted, models loaded, quantized, deployed, ready" width="100%"/>
 </div>
  
 I don't treat IoT and AI as separate fields. The interesting problems sit where a sensor produces data, a small model has to understand it, and the answer has to arrive in milliseconds on hardware with almost no memory. I started in IoT and full-stack work, and I've been moving steadily toward the model side: retrieval, detection, quantization, and getting all of it to run on a board that costs less than a dinner.
