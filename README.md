@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="assets/hero.svg" alt="Aniket Chakraborty: AI/ML engineer. A silhouette stands in rippling water beneath planets." width="100%"/>
+<img src="hero.svg" alt="Aniket Chakraborty: AI/ML engineer. A silhouette stands in rippling water beneath planets." width="100%"/>
  
 <br/>
  
