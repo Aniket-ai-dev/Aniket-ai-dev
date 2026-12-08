@@ -10,7 +10,7 @@
 </div>
  
 > [!NOTE]
-> **Open to internships** in AI/ML, LLM systems, Computer Vision, Edge AI and Embedded AI. If you work on on-device vision, or want someone who has shipped real software and real hardware, message me on LinkedIn.
+> **Open to internships** in AI/ML, LLM systems, Computer Vision, Edge AI and Embedded AI and FDE roles. If you work on on-device vision, or want someone who has shipped real software and real hardware, message me on LinkedIn.
  
 <br/>
  
@@ -208,8 +208,8 @@ $ cat TODO.md
 |---|---|
 | NASA Space Apps Challenge 2026 | Global Nominee, Project Pyros |
 | Diversion 2K26 (MLH) | Winner, Best Use of ElevenLabs, Netra Sathi |
-| Hacktropica 2026 | Best Innovation |
-| Metamorph 2K25 | Best Hardware |
+| Hacktropica 2026 | Best Innovation , GhostOS|
+| Hacktropica 2026 | Best Use of Eleven Labs , GhostOS |
 | Hackolution 2K24 | Winner |
  
 Five shown here. The full count is **8 wins**, 3 of them at MLH events, and 2× Best Use of ElevenLabs.
