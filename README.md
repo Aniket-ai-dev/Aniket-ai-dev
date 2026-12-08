@@ -197,7 +197,7 @@ $ cat TODO.md
 ## ~/constellation
  
 <div align="center">
-<img src="assets/constellation.svg" alt="Skill constellation: tools grouped into vision, LLM systems, core, edge and graphics, and web clusters" width="100%"/>
+<img src="constellation.svg" alt="Skill constellation: tools grouped into vision, LLM systems, core, edge and graphics, and web clusters" width="100%"/>
 </div>
  
 <br/>
