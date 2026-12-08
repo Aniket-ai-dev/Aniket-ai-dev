@@ -17,7 +17,7 @@
 ## ~/whoami
  
 <div align="center">
-<img src="assets/neofetch.svg" alt="neofetch-style summary of Aniket Chakraborty" width="100%"/>
+<img src="neofetch.svg" alt="neofetch-style summary of Aniket Chakraborty" width="100%"/>
 </div>
  
 ```python
@@ -116,7 +116,7 @@ flowchart LR
 Numbers I've actually measured, in one place.
  
 <div align="center">
-<img src="assets/monitor.svg" alt="Measured results: retrieval accuracy, banknote detection mAP, real-time and scale numbers" width="100%"/>
+<img src="monitor.svg" alt="Measured results: retrieval accuracy, banknote detection mAP, real-time and scale numbers" width="100%"/>
 </div>
  
 Next on the list, because I won't claim it until I've run it:
@@ -183,7 +183,7 @@ edge         raspberry-pi  esp32  webgpu  webgl2  threejs
  
 <br/><br/>
  
-<img src="assets/cava.svg" alt="" width="100%"/>
+<img src="cava.svg" alt="" width="100%"/>
  
 <sub>Measure first, claim later.</sub>
  
